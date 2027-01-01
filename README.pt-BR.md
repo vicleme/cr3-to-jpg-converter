@@ -4,6 +4,8 @@
 
 Converte em lote fotos RAW **.CR3** da Canon para **.JPG**, com interface gráfica e linha de comando.
 
+![Janela do programa após uma conversão](docs/screenshot.png)
+
 ## Recursos
 
 - Converte uma pasta inteira (com ou sem subpastas) ou arquivos escolhidos

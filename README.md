@@ -6,6 +6,8 @@ Batch convert Canon **.CR3** RAW photos to **.JPG**, with a desktop interface an
 
 > The interface and command-line messages are in Brazilian Portuguese.
 
+![Application window after a conversion](docs/screenshot.png)
+
 ## Features
 
 - Convert a whole folder (optionally with subfolders) or selected files
